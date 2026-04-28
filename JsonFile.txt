@@ -1,0 +1,10 @@
+{}-Object
+[]-Array
+:-key-value separator
+, -Element separator
+""- String representation
+true/false -boolean representation
+null -Empty value
+{
+    "field_value":value
+}
